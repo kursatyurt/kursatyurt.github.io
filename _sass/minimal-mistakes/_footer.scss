@@ -4,9 +4,8 @@
 
 .page__footer {
   @include clearfix;
-  float: left;
-  margin-left: 0;
-  margin-right: 0;
+  float: inline-start;
+  margin-inline: 0;
   width: 100%;
   margin-top: 1em;
   color: $muted-text-color;
@@ -18,8 +17,7 @@
 
   footer {
     @include clearfix;
-    margin-left: auto;
-    margin-right: auto;
+    margin-inline: auto;
     margin-top: 1em;
     max-width: 100%;
     padding: 0 1em 2em;
@@ -48,7 +46,7 @@
 
 .page__footer-copyright {
   font-family: $global-font-family;
-  font-size: $type-size-8;
+  font-size: $type-size-7;
 }
 
 .page__footer-follow {
@@ -63,17 +61,17 @@
     padding-top: 5px;
     padding-bottom: 5px;
     font-family: $sans-serif-narrow;
-    font-size: $type-size-7;
+    font-size: $type-size-6;
     text-transform: uppercase;
   }
 
-  li + li:before {
+  li + li::before {
     content: "";
-    padding-right: 5px;
+    padding-inline-end: 5px;
   }
 
   a {
-    padding-right: 5px;
+    padding-inline-end: 5px;
     font-weight: bold;
   }
 
