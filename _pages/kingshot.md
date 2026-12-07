@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Kingshot March Calculator"
+title: "Kingshot Bear Hunt March Calculator"
 permalink: /kingshot/
 author_profile: false
 ---
@@ -13,18 +13,32 @@ author_profile: false
 </style>
 
 <div id="ks">
+  <p>Enter your numbers in thousands (K), e.g. <code>148</code> means 148,000. The table below updates as you type.</p>
+  <h3>Step 1: Your troops</h3>
   <p>
     <label>Infantry (K)</label><input id="t0" type="number" step="any" min="0" value="0"><br>
     <label>Cavalry (K)</label><input id="t1" type="number" step="any" min="0" value="0"><br>
-    <label>Archers (K)</label><input id="t2" type="number" step="any" min="0" value="0"><br>
-    <label>Join marches</label><input id="n" type="number" min="0" value="4"><br>
-    <label>March cap (K)</label><input id="cap" type="number" step="any" min="1" value="0"><br>
+    <label>Archers (K)</label><input id="t2" type="number" step="any" min="0" value="0">
+  </p>
+  <h3>Step 2: Join marches</h3>
+  <p>
+    <label>Join marches</label><input id="n" type="number" min="0" value="6"><br>
+    <label>March cap (K)</label><input id="cap" type="number" step="any" min="1" value="100">
+  </p>
+  <h3>Step 3: Your own rally</h3>
+  <p>
     <label>Deployment Capacity (K)</label><input id="rs" type="number" step="any" min="0" value="0"><br>
+    <small>Max troops your own rally can take. Join marches are filled first; the rally gets what is left.</small>
+  </p>
+  <h3>Step 4: Troop ratio (optional)</h3>
+  <p>
     <label>Ratio % (I / C / A)</label>
     <input id="r0" type="number" min="0" value="10" style="width:4em">
     <input id="r1" type="number" min="0" value="10" style="width:4em">
-    <input id="r2" type="number" min="0" value="80" style="width:4em">
+    <input id="r2" type="number" min="0" value="80" style="width:4em"><br>
+    <small>If a troop type runs short, the gap is filled with archers, then cavalry, then infantry.</small>
   </p>
+  <h3>Result</h3>
   <div id="out"></div>
 </div>
 
